@@ -65,6 +65,8 @@
 
 ✅ 결과 확인: **채팅 가능**은 대화만, **편집 가능**은 설정과 공유를 관리할 수 있는 권한입니다. 1-3의 공유 화면에서 본인의 **편집할 수 있음** 표시를 확인합니다.
 
+![Microsoft Learn의 권한 비교: Can edit은 관리 가능, Can chat은 관리 불가](./images/lab04/lab04-step1-5a.png)
+
 ### 단계 1-6. 현재 계정에서 동작 확인
 
 6. **추가됨**에서 **M365 교육 길잡이** 카드의 이름이나 아이콘을 눌러 채팅을 시작합니다. 이 시험은 소유자 계정의 동작만 확인하며, 다른 사용자의 접근 권한을 검증하지 않습니다.
@@ -157,7 +159,7 @@ MS-4019를 처음 듣는 사람에게 실습 순서를 간단히 안내해 주�
 
 ### 단계 3-2. 압축 파일 확인
 
-2. 다운로드한 ZIP을 로컬에서 엽니다. `manifest.json`에 표시 이름과 설명이 있고, 선언형 에이전트의 JSON(예: `declarativeAgent_0.json`)에 `instructions`와 시작 프롬프트가 있는지 확인합니다. 구성에 테넌트 정보가 포함될 수 있으므로 ZIP이나 JSON을 공유하지 않습니다.
+2. 다운로드 폴더에서 ZIP을 로컬로 엽니다. `manifest.json`에서 표시 이름과 설명을 확인합니다. `copilotAgents` 아래 `declarativeAgents`의 `file`이 가리키는 JSON(실측: `declarativeAgent_0.json`)을 찾아 `instructions`와, 시작 프롬프트를 추가했다면 `conversation_starters`를 확인합니다. 구성에 테넌트 정보가 포함될 수 있으므로 ZIP이나 JSON을 공유하지 않습니다.
 
 <!-- 📷 lab04-step3-2a: 압축 파일 확인 조작 화면 -->
 

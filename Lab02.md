@@ -228,9 +228,9 @@ Project Satisfaction, Communication Effectiveness, Timeline Adherence, Overall E
 
 ### 단계 3-2. 연구용 자료 준비
 
-2. 다운로드한 Contoso Outdoor 제품 Word 문서 네 개와 가상 IT 정책 Word 문서 한 개를 직접 열어 봅니다.
+2. 아직 받은 파일이 없으면 [실습 파일 목록](./files/README.md)에서 Contoso Outdoor 제품 네 개와 가상 IT 정책 파일을 각각 열고 **Download raw file**(다운로드 아이콘)을 선택합니다. 내려받은 Word 문서 다섯 개를 직접 열어 봅니다.
 
-<!-- 📷 lab02-step3-2a: 연구용 자료 준비 조작 화면 -->
+![가상 제품 자료를 내려받는 GitHub 버튼 예시](./images/lab03/lab03-step4-6a.png)
 
 ✅ 결과 확인: [실습 파일 목록](./files/README.md)에 있는 제품·정책 파일 다섯 개가 모두 열립니다. 가상 자료를 실제 회사 정책이나 제품 자료로 바꾸지 않습니다.
 
