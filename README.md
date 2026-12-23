@@ -23,17 +23,19 @@ permalink: /guide.html
 |---|---|---|
 | [Lab 1](Lab01.md) | Copilot Chat과 서밋 기획 | 서밋 기획 Word 문서 및 발표자료 |
 | [Lab 2](Lab02.md) | Analyst, Researcher, Prompt Coach | 설문 분석 결과 및 조사 보고서 |
-| [Lab 3](Lab03.md) | Agent Builder, SharePoint | 교육 안내 에이전트, IT 정책 에이전트, 제품 카탈로그 에이전트 |
-| [Lab 4](Lab04.md) | 관리, 공유, Teams | 공유·관리 검증 결과 |
+| [Lab 3](Lab03.md) | Agent Builder | 교육 안내·학습 어드바이저·IT 정책 에이전트 |
+| [Lab 4](Lab04.md) | SharePoint 제품 카탈로그 | 제품 문서 네 개와 제품 카탈로그 에이전트 |
+| [Lab 5](Lab05.md) | 관리, 공유, Teams | 공유·관리 검증 결과 |
 
 ## 실습 파일
 
-[실습 파일 다운로드](./files/README.md)에서 Lab 2의 설문 원본과 Lab 2·3의 정책·제품 샘플을 받습니다. 실습 사이트에서는 파일을 클릭하면 다운로드됩니다. GitHub에서는 파일을 열고 **Download raw file**을 클릭합니다.
+[실습 파일 다운로드](./files/README.md)에서 설문 원본(Lab 2), IT 정책 문서(Lab 2·3), 제품 카탈로그 문서(Lab 2·4)를 받습니다. 실습 사이트에서는 파일을 클릭하면 다운로드됩니다. GitHub에서는 파일을 열고 **Download raw file**을 클릭합니다.
 
 ## 실습 진행 범위
 
 - 숨김 슬라이드의 별도 실습은 건너뜁니다.
 - Lab 2: 실습 샘플만 사용합니다. Outlook은 수신자 없는 초안으로 저장하고, Teams 업로드는 승인된 실습 채널에서만 합니다.
-- Lab 4: 지정 계정으로만 진행합니다. 사용자 추가, 권한 변경, 링크 배포, 조직 카탈로그 제출, 삭제는 하지 않습니다.
+- Lab 4: 승인된 SharePoint 실습 사이트를 사용합니다. 새 사이트는 생성이 허용된 경우에만 비공개로 만듭니다.
+- Lab 5: 지정 계정으로만 진행합니다. 사용자 추가, 권한 변경, 링크 배포, 조직 카탈로그 제출, 삭제는 하지 않습니다.
 
 [촬영·검증 범위](./Lab-Results.md)
