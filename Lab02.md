@@ -419,6 +419,7 @@ Project Satisfaction, Communication Effectiveness, Timeline Adherence, Overall E
 서론, 마무리, 오전 9시, 11시, 오후 1시 30분, 3시 세션,
 두 번의 짧은 휴식 시간, 그리고 점심 시간을 포함해
 테이블 형식으로 작성해 주세요.
+------
 위 프롬프트를 분석하고,
 더 구체적이고 효과적인 결과를 얻을 수 있도록 개선해 주세요.
 개선 이유도 함께 설명해 주세요.
