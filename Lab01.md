@@ -1,6 +1,11 @@
+---
+title: "Lab 1: Copilot Chat과 서밋 기획"
+lab: 1
+---
+
 # Lab 1: Copilot Chat 기본 사용과 고객 혁신 서밋 기획
 
-[공통 준비 및 문제 해결](./README.md#시작-전-공통-준비) · **결과물:** 서밋 기획 Word 문서와 PowerPoint 발표자료.
+[공통 준비 및 문제 해결](./README.md) · **결과물:** 서밋 기획 Word 문서와 PowerPoint 발표자료.
 
 ## 작업 1. Copilot Chat 화면 둘러보기
 

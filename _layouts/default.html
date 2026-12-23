@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description | escape }}">
+  <title>{{ page.title | default: site.title | escape }} | {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="{{ '/' | relative_url }}">MS-4019 <span>실습 가이드</span></a>
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="{{ '/' | relative_url }}">실습 홈</a>
+        <a href="{{ '/guide.html' | relative_url }}">시작 전 준비</a>
+        <a href="{{ '/files/' | relative_url }}">실습 파일</a>
+        <a href="{{ '/Lab-Results.html' | relative_url }}">검증 현황</a>
+      </nav>
+    </div>
+  </header>
+  <div class="page-shell">
+    <aside class="sidebar" aria-label="실습 탐색">
+      <p class="sidebar-title">실습 순서</p>
+      <nav aria-label="Lab 목록">
+        {% for lab in site.data.labs %}
+        <a class="lab-link{% if page.lab == lab.number %} current{% endif %}" href="{{ lab.path | relative_url }}"{% if page.lab == lab.number %} aria-current="page"{% endif %}>
+          <span>Lab {{ lab.number }}</span>{{ lab.title }}
+        </a>
+        {% endfor %}
+      </nav>
+      <nav class="page-toc" aria-label="현재 페이지 목차" hidden>
+        <p class="sidebar-title">이 페이지</p>
+        <ol></ol>
+      </nav>
+    </aside>
+    <main id="content" class="main-content">
+      {% if page.lab %}
+      <p class="breadcrumb"><a href="{{ '/' | relative_url }}">실습 홈</a> <span aria-hidden="true">/</span> Lab {{ page.lab }}</p>
+      {% endif %}
+      <article class="lesson">{{ content }}</article>
+      {% if page.lab %}
+      <nav class="lesson-pagination" aria-label="이전 및 다음 실습">
+        {% assign previous_number = page.lab | minus: 1 %}
+        {% assign next_number = page.lab | plus: 1 %}
+        {% for lab in site.data.labs %}
+          {% if lab.number == previous_number %}
+          <a href="{{ lab.path | relative_url }}"><small>이전 실습</small>← Lab {{ lab.number }}. {{ lab.title }}</a>
+          {% endif %}
+          {% if lab.number == next_number %}
+          <a class="next" href="{{ lab.path | relative_url }}"><small>다음 실습</small>Lab {{ lab.number }}. {{ lab.title }} →</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+      {% endif %}
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div>MS-4019 실습 가이드 · <a href="https://github.com/hahaysh/MS-4019-lab">GitHub 저장소</a></div>
+  </footer>
+</body>
+</html>

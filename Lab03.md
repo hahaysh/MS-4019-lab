@@ -1,6 +1,11 @@
+---
+title: "Lab 3: Agent Builder와 SharePoint 에이전트"
+lab: 3
+---
+
 # Lab 3: Agent Builder와 SharePoint 에이전트 만들기
 
-[공통 준비 및 문제 해결](./README.md#시작-전-공통-준비) · **준비물:** [정책·제품 샘플](./files/README.md), 승인된 SharePoint 실습 사이트 또는 사이트 생성 허가.
+[공통 준비 및 문제 해결](./README.md) · **준비물:** [정책·제품 샘플](./files/README.md), 승인된 SharePoint 실습 사이트 또는 사이트 생성 허가.
 
 ## 작업 1. 자연어로 교육 안내 에이전트 생성
 
@@ -242,7 +247,7 @@ Agent Builder와 Copilot Studio 중
 
 ### 단계 3-1. 정책 문서 확보
 
-1. GitHub에서 [contoso_it_policy.docx](./files/contoso_it_policy.docx)를 열고 **Download raw file**(다운로드 아이콘)을 선택합니다. Lab 2에서 같은 문서를 실습 OneDrive에 저장했다면 그대로 사용합니다. 이 파일은 실제 회사 정책이 아닌 가상 샘플입니다.
+1. [contoso_it_policy.docx](./files/contoso_it_policy.docx)를 다운로드합니다. GitHub에서 열었다면 **Download raw file**을 선택합니다. Lab 2에서 실습 OneDrive에 저장했다면 그대로 사용합니다. 실제 회사 정책이 아닌 가상 샘플입니다.
 
 ![GitHub에서 가상 IT 정책 문서를 내려받는 버튼](./images/lab03/lab03-step3-1a.png)
 
@@ -380,7 +385,7 @@ FAQ를 처리하는 지원 AI야.
 
 ### 단계 4-6. 샘플 다운로드
 
-6. [제품 카탈로그 샘플](./files/README.md)에서 각 Word 문서를 열고 **Download raw file**(다운로드 아이콘)을 눌러 네 파일을 로컬 `products` 폴더에 모읍니다. Lab 2에서 이미 받았다면 같은 파일을 사용합니다.
+6. [제품 카탈로그 샘플](./files/README.md)의 Word 파일 네 개를 내려받아 로컬 `products` 폴더에 모읍니다. GitHub에서 열었다면 각 파일의 **Download raw file**을 선택합니다. Lab 2에서 이미 받았다면 같은 파일을 사용합니다.
 
 ![GitHub 제품 카탈로그의 tents.docx 다운로드 버튼](./images/lab03/lab03-step4-6a.png)
 

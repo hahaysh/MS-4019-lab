@@ -1,6 +1,11 @@
+---
+title: "Lab 2: Analyst, Researcher, Prompt Coach"
+lab: 2
+---
+
 # Lab 2: 미리 빌드된 에이전트 활용 — Analyst, Researcher, Prompt Coach
 
-[공통 준비 및 문제 해결](./README.md#시작-전-공통-준비) · **준비물:** [실습 파일](./files/README.md), Lab 1의 서밋 기획 Word 문서.
+[공통 준비 및 문제 해결](./README.md) · **준비물:** [실습 파일](./files/README.md), Lab 1의 서밋 기획 Word 문서.
 
 ## 작업 1. 에이전트 탐색
 
@@ -24,7 +29,7 @@
 
 ### 단계 2-1. 설문 파일 확보
 
-1. [Project_Nexus_survey_results.xlsx](./files/Project_Nexus_survey_results.xlsx)를 열고 **Download raw file**(다운로드 아이콘)을 클릭합니다. 링크를 열 수 없다면 [공식 원본 페이지](https://github.com/MicrosoftLearning/MS-4004-Empower-workforce-copilot-use-cases/blob/6481031ff14669f7f1617e3cc402823b8c6e5b63/ResourceFiles/Project_Nexus_survey_results.xlsx)에서 같은 버튼을 누릅니다.
+1. [Project_Nexus_survey_results.xlsx](./files/Project_Nexus_survey_results.xlsx)를 다운로드합니다. GitHub에서 열었다면 **Download raw file**을 클릭합니다. 링크를 열 수 없다면 [공식 원본 페이지](https://github.com/MicrosoftLearning/MS-4004-Empower-workforce-copilot-use-cases/blob/6481031ff14669f7f1617e3cc402823b8c6e5b63/ResourceFiles/Project_Nexus_survey_results.xlsx)에서 같은 버튼을 누릅니다.
 
 ![GitHub에서 Project Nexus 원본 파일을 내려받는 버튼이 빨간 박스로 표시됨](./images/lab02/lab02-step2-1a.png)
 
@@ -194,7 +199,7 @@ Project Satisfaction, Communication Effectiveness, Timeline Adherence, Overall E
 
 ### 단계 3-2. 연구용 자료 준비
 
-2. 아직 받은 파일이 없으면 [실습 파일 목록](./files/README.md)에서 Contoso Outdoor 제품 네 개와 가상 IT 정책 파일을 각각 열고 **Download raw file**(다운로드 아이콘)을 선택합니다. 내려받은 Word 문서 다섯 개를 직접 열어 봅니다.
+2. 아직 받은 파일이 없으면 [실습 파일 목록](./files/README.md)에서 Contoso Outdoor 제품 네 개와 가상 IT 정책 파일을 내려받습니다. GitHub에서 열었다면 각 파일의 **Download raw file**을 선택합니다. Word 문서 다섯 개를 직접 열어 봅니다.
 
 ![가상 제품 자료를 내려받는 GitHub 버튼 예시](./images/lab03/lab03-step4-6a.png)
 

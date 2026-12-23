@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light;
+  --ink: #1b2533;
+  --muted: #526174;
+  --blue: #005a9e;
+  --line: #dce3ec;
+  --surface: #f5f8fc;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.7 "Malgun Gothic", "Segoe UI", sans-serif; }
+a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #003e73; }
+:focus-visible { outline: 3px solid #e97800; outline-offset: 3px; }
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 20; padding: .5rem; background: #fff; }
+.skip-link:focus { top: .5rem; }
+.site-header { border-bottom: 1px solid var(--line); background: #fff; }
+.header-inner { max-width: 1440px; margin: auto; padding: .9rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+.site-title { color: #153753; font-size: 1.15rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.site-title span { color: var(--muted); font-weight: 500; }
+.header-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; }
+.header-nav a { color: #33475b; font-size: .9rem; font-weight: 600; text-decoration: none; }
+.page-shell { max-width: 1440px; margin: auto; display: grid; grid-template-columns: 248px minmax(0, 1fr); gap: 3rem; padding: 2rem; }
+.sidebar { align-self: start; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; padding-right: 1rem; }
+.sidebar-title { margin: 0 0 .65rem; color: var(--muted); font-size: .8rem; font-weight: 700; letter-spacing: .03em; }
+.lab-link { display: block; margin: .2rem 0; padding: .55rem .7rem; border-left: 3px solid transparent; border-radius: 0 5px 5px 0; color: #34495e; font-size: .9rem; text-decoration: none; line-height: 1.45; }
+.lab-link span { display: block; color: var(--blue); font-size: .75rem; font-weight: 700; }
+.lab-link:hover, .lab-link.current { color: #123d63; background: #edf5fd; }
+.lab-link.current { border-left-color: #0078d4; font-weight: 700; }
+.page-toc { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.page-toc ol { margin: 0; padding-left: 1.25rem; }
+.page-toc li { margin: .35rem 0; font-size: .84rem; line-height: 1.4; }
+.main-content { min-width: 0; max-width: 960px; padding-bottom: 3rem; }
+.breadcrumb { margin: 0 0 1rem; color: var(--muted); font-size: .85rem; }
+.breadcrumb span { padding: 0 .35rem; }
+.lesson h1 { margin: 0 0 1rem; font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.3; letter-spacing: -.025em; }
+.lesson h2 { margin: 3rem 0 1rem; padding-bottom: .5rem; border-bottom: 1px solid var(--line); font-size: 1.5rem; scroll-margin-top: 1rem; }
+.lesson h3 { margin: 2rem 0 .6rem; font-size: 1.15rem; scroll-margin-top: 1rem; }
+.lesson p, .lesson li { overflow-wrap: anywhere; }
+.lesson img { display: block; max-width: 100%; height: auto; margin: 1rem 0; }
+.lesson pre { position: relative; overflow-x: auto; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); white-space: pre-wrap; overflow-wrap: anywhere; }
+.lesson code { font-family: Consolas, monospace; font-size: .9em; }
+.lesson :not(pre) > code { padding: .1rem .25rem; border-radius: 3px; background: #f0f3f6; }
+.lesson blockquote { margin: 1.5rem 0; padding: .1rem 1rem; border-left: 4px solid #0078d4; background: #f0f7ff; }
+.lesson table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.lesson th, .lesson td { padding: .6rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.lesson th { background: var(--surface); }
+.button { display: inline-block; margin: .3rem .5rem .3rem 0; padding: .5rem 1rem; border: 1px solid var(--blue); border-radius: 5px; background: var(--blue); color: #fff; font-weight: 700; text-decoration: none; }
+.button:hover { background: #003e73; color: #fff; }
+.button-secondary { background: #fff; color: var(--blue); }
+.lesson-pagination { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.lesson-pagination a { max-width: 100%; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: 6px; font-weight: 600; text-decoration: none; }
+.lesson-pagination small { display: block; color: var(--muted); font-weight: 400; }
+.lesson-pagination .next { margin-left: auto; text-align: right; }
+.site-footer { border-top: 1px solid var(--line); padding: 1.5rem 2rem; color: var(--muted); font-size: .85rem; }
+.site-footer div { max-width: 1376px; margin: auto; }
+@media (max-width: 760px) {
+  .header-inner { align-items: flex-start; flex-direction: column; padding: 1rem; gap: .6rem; }
+  .page-shell { display: block; padding: 1.25rem 1rem; }
+  .sidebar { position: static; max-height: none; padding: 0 0 1rem; border-bottom: 1px solid var(--line); }
+  .sidebar nav[aria-label="Lab 목록"] { display: flex; overflow-x: auto; gap: .25rem; }
+  .lab-link { flex: 0 0 160px; }
+  .page-toc { display: none; }
+  .main-content { padding-top: 1.5rem; }
+  .lesson h2 { margin-top: 2rem; }
+}

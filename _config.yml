@@ -1,0 +1,27 @@
+title: MS-4019 실습 가이드
+description: Microsoft 365 Copilot과 에이전트를 직접 따라 하는 실습
+url: https://hahaysh.github.io
+baseurl: /MS-4019-lab
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - README.md
+  - files/README.md
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - scripts
+  - _instructor
+  - _validation
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

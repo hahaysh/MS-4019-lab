@@ -1,0 +1,16 @@
+- number: 1
+  title: Copilot Chat과 서밋 기획
+  path: /Lab01.html
+  description: Copilot Chat으로 서밋을 기획하고 Word 문서와 발표자료를 만듭니다.
+- number: 2
+  title: Analyst, Researcher, Prompt Coach
+  path: /Lab02.html
+  description: 설문을 분석하고 실습 자료를 조사하며 프롬프트를 개선합니다.
+- number: 3
+  title: Agent Builder와 SharePoint 에이전트
+  path: /Lab03.html
+  description: 교육·정책·제품 카탈로그 에이전트를 만들고 시험합니다.
+- number: 4
+  title: 에이전트 관리와 Teams
+  path: /Lab04.html
+  description: 공유 및 관리 옵션을 확인하고 가능한 경우 Teams에서 시험합니다.
